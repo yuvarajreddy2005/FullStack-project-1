@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Examination Portal</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div id="loginPage" class="centerCard">
+
+<h1>Online Exam System</h1>
+
+<input type="text" id="username" placeholder="Username">
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+</div>
+
+
+
+<!-- DASHBOARD -->
+
+<div id="dashboard" class="centerCard">
+
+<h2>Student Dashboard</h2>
+
+<button onclick="startExam()">Start Exam</button>
+<button onclick="logout()">Logout</button>
+
+</div>
+
+
+
+<!-- EXAM PAGE -->
+
+<div id="examPage" class="layout">
+
+<div class="sidebar">
+
+<h2>Exam Panel</h2>
+
+<div class="timerCircle">
+<span id="timer">10:00</span>
+</div>
+
+<div id="questionCounter">Question 1 / 15</div>
+
+<button id="nextBtn" onclick="nextQuestion()">Next</button>
+
+<button id="submitBtn" onclick="submitExam()">Submit Exam</button>
+
+</div>
+
+
+<div class="main">
+
+<h1 id="questionText"></h1>
+
+<div id="options" class="optionsGrid"></div>
+
+</div>
+
+</div>
+
+
+
+<!-- RESULT PAGE -->
+
+<div id="resultPage" class="centerCard">
+
+<h1>Exam Result</h1>
+
+<div class="scoreBox" id="score">0%</div>
+
+<p id="scoreDetails"></p>
+
+<button onclick="backDashboard()">Back To Dashboard</button>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
